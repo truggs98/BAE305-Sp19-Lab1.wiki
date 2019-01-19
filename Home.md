@@ -18,6 +18,7 @@ I am now including an image as an example:
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 In order to evaluate the resistance of each of the four resistors three methods were utilized. The expected nominal resistance and tolerance was determined utilizing the color bands on each resistor. The tolerance was then used to determined the maximum and minimum expected resistances. The resistances were then measured using both the Fluke and generic Digital Multimeters. These measured values were then compared to the expected range determined by the nominal resistance and tolerance.
+
 A similar approach was taken when evaluating the capacitance of the four capacitors. The expected nominal capacitance was determined by the code or the nominal value printed on the capacitor. The tolerance was also determined when applicable. The capacitance was then measured for each of the capacitors utilizing both the Fluke Digital Multimeter and the Dedicated Capacitance Meter. 
 # Test Results
 What are your results?
