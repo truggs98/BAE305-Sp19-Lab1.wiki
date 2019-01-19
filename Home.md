@@ -24,6 +24,8 @@ I am now including an image as an example:
 7. Function Generator
 8. Oscilloscope
 9. Proto Board
+10. Various wires
+11. BNC Cables
 # Test Procedures
 In order to evaluate the resistance of each of the four resistors three methods were utilized. The expected nominal resistance and tolerance was determined utilizing the color bands on each resistor. The tolerance was then used to determined the maximum and minimum expected resistances. The resistances were then measured using both the Fluke and generic Digital Multimeters. These measured values were then compared to the expected range determined by the nominal resistance and tolerance.
 
