@@ -15,15 +15,15 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-Four various resistors
-Four various capacitors
-Fluke Digital Multimeter
-Generic Digital Multimeter
-Dedicated Capacitance Meter
-DC Power Supply
-Function Generator
-Oscilloscope
-Proto Board
+1. Four various resistors
+2. Four various capacitors
+3. Fluke Digital Multimeter
+4. Generic Digital Multimeter
+5. Dedicated Capacitance Meter
+6. DC Power Supply
+7. Function Generator
+8. Oscilloscope
+9. Proto Board
 # Test Procedures
 In order to evaluate the resistance of each of the four resistors three methods were utilized. The expected nominal resistance and tolerance was determined utilizing the color bands on each resistor. The tolerance was then used to determined the maximum and minimum expected resistances. The resistances were then measured using both the Fluke and generic Digital Multimeters. These measured values were then compared to the expected range determined by the nominal resistance and tolerance.
 
