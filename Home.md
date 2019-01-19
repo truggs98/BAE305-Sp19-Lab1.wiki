@@ -15,7 +15,15 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+Four various resistors
+Four various capacitors
+Fluke Digital Multimeter
+Generic Digital Multimeter
+Dedicated Capacitance Meter
+DC Power Supply
+Function Generator
+Oscilloscope
+Proto Board
 # Test Procedures
 In order to evaluate the resistance of each of the four resistors three methods were utilized. The expected nominal resistance and tolerance was determined utilizing the color bands on each resistor. The tolerance was then used to determined the maximum and minimum expected resistances. The resistances were then measured using both the Fluke and generic Digital Multimeters. These measured values were then compared to the expected range determined by the nominal resistance and tolerance.
 
