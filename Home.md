@@ -31,7 +31,7 @@ A similar approach was taken when evaluating the capacitance of the four capacit
 
 The output voltage across the DC power supply was then evaluated for the constant 5 volt output as well as V1 and V2. The Fluke Digital Multimeter was used to measure the voltage across the constant 5 volt output and the measurement was then compared to the nominal expected value of 5 volts. Next both the V1 and V2 outputs were set to 1.5 volts, 7 volts, and 12 volts. The output voltage was measured at each of these values for both V1 and V2 and compared to the expected voltage.
 
-Finally, a 2 kHz sine wave of maximum amplitude was produced utilizing the function generator. The amplitude and frequency of this wave was evaluated using five different approaches. First, the function generator was connected to channel 1 of the oscilloscope. 
+Finally, a 2 kHz sine wave of maximum amplitude was produced utilizing the function generator. The amplitude and frequency of this wave was evaluated using five different approaches. First, the function generator was connected to channel 1 of the oscilloscope. Using the auto set function on the oscilloscope it was set to read and display the sine wave produced by the function generator. The frequency and amplitude were then determined reading directly off the oscilloscope screen, utilizing the cursors on the oscilloscope, and the measurement functions on the oscilloscope. The function generator was then connected to both the Fluke and Generic Digital Multimeters to determine the amplitude and frequency. Each of the measured values was then compared to the expected values read from the function generator settings.
 # Test Results
 What are your results?
 # Discussion
