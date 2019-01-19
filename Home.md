@@ -19,7 +19,11 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 In order to evaluate the resistance of each of the four resistors three methods were utilized. The expected nominal resistance and tolerance was determined utilizing the color bands on each resistor. The tolerance was then used to determined the maximum and minimum expected resistances. The resistances were then measured using both the Fluke and generic Digital Multimeters. These measured values were then compared to the expected range determined by the nominal resistance and tolerance.
 
-A similar approach was taken when evaluating the capacitance of the four capacitors. The expected nominal capacitance was determined by the code or the nominal value printed on the capacitor. The tolerance was also determined when applicable. The capacitance was then measured for each of the capacitors utilizing both the Fluke Digital Multimeter and the Dedicated Capacitance Meter. 
+A similar approach was taken when evaluating the capacitance of the four capacitors. The expected nominal capacitance was determined by the code or the nominal value printed on the capacitor. The tolerance was also determined when applicable. The capacitance was then measured for each of the capacitors utilizing both the Fluke Digital Multimeter and the Dedicated Capacitance Meter. These measure values were then compared to the expected nominal capacitance and expected range when applicable.
+
+The output voltage across the DC power supply was then evaluated for the constant 5 volt output as well as V1 and V2. The Fluke Digital Multimeter was used to measure the voltage across the constant 5 volt output and the measurement was then compared to the nominal expected value of 5 volts. Next both the V1 and V2 outputs were set to 1.5 volts, 7 volts, and 12 volts. The output voltage was measured at each of these values for both V1 and V2 and compared to the expected voltage.
+
+Finally, a 2 kHz sine wave of maximum amplitude was produced utilizing the function generator. The amplitude and frequency of this wave was evaluated using five different approaches. First, the function generator was connected to channel 1 of the oscilloscope. 
 # Test Results
 What are your results?
 # Discussion
