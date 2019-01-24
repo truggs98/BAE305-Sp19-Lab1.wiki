@@ -35,6 +35,16 @@ The output voltage across the DC power supply was then evaluated for the constan
 
 Finally, a 2 kHz sine wave of maximum amplitude was produced utilizing the function generator. The amplitude and frequency of this wave was evaluated using five different approaches. First, the function generator was connected to channel 1 of the oscilloscope. Using the auto set function on the oscilloscope it was set to read and display the sine wave produced by the function generator. The frequency and amplitude were then determined reading directly off the oscilloscope screen, utilizing the cursors on the oscilloscope, and the measurement functions on the oscilloscope. The function generator was then connected to both the Fluke and Generic Digital Multimeters to determine the amplitude and frequency. Each of the measured values was then compared to the expected values read from the function generator settings.
 # Test Results
-What are your results?
+a) Resistor Table
+![](https://github.com/truggs98/BAE305-Sp19-Lab1/blob/master/Resistor%20Table-%202.png)
+
+b) Capacitor Table
+![](https://github.com/truggs98/BAE305-Sp19-Lab1/blob/master/Capacitor%20Table-%202.png)
+
+c) Channel Table
+![](https://github.com/truggs98/BAE305-Sp19-Lab1/blob/master/Channel%20Table-%202.png)
+
+d) Measurement Method Table
+![](https://github.com/truggs98/BAE305-Sp19-Lab1/blob/master/Measurement%20Table-%202.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
