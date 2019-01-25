@@ -2,10 +2,19 @@
 
 # By: Thomas Ruggles, Tyler Nichols, Amelia Bolin
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+Lab 1 served as an introduction to basic electrical engineering lab equipment. Resistor and capacitor values were read, then measured using different DMMs of various accuracy (Fluke and generic), and compared the numbers. Different voltages from a DC power supply where also read using the DMMs (multiple channels) and then compared. Lastly, the voltage (amplitude) of a 2 kHz sine wave signal from a function generator was found using various techniques (counting, cursors, features, Fluke and Generic DMM). Overall, there were significant differences for all measurements depending on the measurement type. All measurements were within the respective tolerances set for the components.
+
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+•	4 Resistors (varying resistance values)
+•	4 Capacitors (2 Electrolytic, 2 Ceramic)
+•	D.C. Power Supply
+•	Connection Cables/Wires
+•	Function Generator
+•	Fluke DMM
+•	Generic DMM
+•	Oscilloscope
+•	Breadboard 
+
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
