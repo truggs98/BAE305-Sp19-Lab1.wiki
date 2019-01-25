@@ -51,4 +51,5 @@ d) Measurement Method Table
 
 ![](https://github.com/truggs98/BAE305-Sp19-Lab1/blob/master/Measurement%20Table-%202.png)
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+All the measured resistor values from part a fell within the given acceptable ranges, as did all capacitors in part b. For each channel in part c, all measured voltages were within .15 V of the expected voltage. In part d, all of our measurement methods gave fairly accurate amplitude values, except with the generic DMM which gave a low reading. All frequency values in part d were within .2 Hz of each other, except the value obtained "counting squares", which was slightly high. Since most of our readings gave accurate results that fell within the expected ranges, we can assume the components we were measuring was produced correctly and can be used in a circuit. 
+This lab allowed us to get a solid understanding of the equipment we will be working with this semester. We were able to practice measuring equipment as well as become more familiar with machines like the function generator and oscilloscope. The oscilloscope did give us some issues during our lab but it was mostly due to our unfamiliarity with the controls. 
