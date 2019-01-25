@@ -2,7 +2,7 @@
 
 # By: Thomas Ruggles, Tyler Nichols, Amelia Bolin
 # Summary
-Lab 1 served as an introduction to basic electrical engineering lab equipment. Resistor and capacitor values were read, then measured using different DMMs of various accuracy (Fluke and generic) and a Dedicated Capacitance Meter, then compared the measured values from each. Different voltages from a DC power supply where also read using the DMMs (multiple channels) and then compared. Lastly, the voltage (amplitude) of a 2 kHz sine wave signal from a function generator was found using various techniques (counting, cursors, features, Fluke and Generic DMM). Overall, there were significant differences for all measurements depending on the measurement type. All measurements were within the respective tolerances set for the components.
+Lab 1 served as an introduction to basic electrical engineering lab equipment. Resistor and capacitor values were read, then measured using different DMMs of various accuracy (Fluke and generic) and a Dedicated Capacitance Meter, then compared the measured values from each. Different voltages from a DC power supply where also read using the DMMs (multiple channels) and then compared. Lastly, the voltage (amplitude) of a 2 kHz sine wave signal from a function generator was found using various techniques (counting, cursors, scope features, Fluke and Generic DMM). Overall, there were significant differences for all measurements depending on the measurement type. All measurements were within the respective tolerances set for the components.
 
 # Materials
 *See **Test Equipment***
