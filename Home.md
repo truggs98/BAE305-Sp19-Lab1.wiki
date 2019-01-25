@@ -5,18 +5,10 @@
 Lab 1 served as an introduction to basic electrical engineering lab equipment. Resistor and capacitor values were read, then measured using different DMMs of various accuracy (Fluke and generic), and compared the numbers. Different voltages from a DC power supply where also read using the DMMs (multiple channels) and then compared. Lastly, the voltage (amplitude) of a 2 kHz sine wave signal from a function generator was found using various techniques (counting, cursors, features, Fluke and Generic DMM). Overall, there were significant differences for all measurements depending on the measurement type. All measurements were within the respective tolerances set for the components.
 
 # Materials
-* 4 Resistors (varying resistance values)
-* 4 Capacitors (2 Electrolytic, 2 Ceramic)
-* D.C. Power Supply
-* Connection Cables/Wires
-* Function Generator
-* Fluke DMM
-* Generic DMM
-* Oscilloscope
-* Breadboard 
+*See **Test Equipment***
 
 # Assembly Procedures
-*See Test Procedures*
+*See **Test Procedures***
 # Test Equipment
 1. Four various resistors
 2. Four various capacitors
